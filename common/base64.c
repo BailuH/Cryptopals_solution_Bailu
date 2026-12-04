@@ -3,7 +3,7 @@
 static const char b64_table[] =
     "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
 
-void hex2b64(uint8_t* data, size_t len, char* out){
+void bytes2b64(uint8_t* data, size_t len, char* out){
     size_t i = 0, o = 0;
 
     while(i+3 <= len){

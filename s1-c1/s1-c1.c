@@ -10,7 +10,7 @@ int main(){
     size_t len = sizeof(data) / sizeof(data[0]);  // 在 main 里 sizeof 才有效
     printf("原始数据的字节长为：%zu\n",len);
     char out[256];
-    hex2b64(data, len, out);
+    bytes2b64(data, len, out);
     printf("%s\n",out);
     return 0;
 }
