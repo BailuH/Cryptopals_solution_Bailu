@@ -2,7 +2,7 @@
 #include <string.h>
 #include <stdint.h>
 #include <stdlib.h>
-#include "hex.h"
+#include <hex.h>
 
 int main(){
     FILE *fp1, *fp2, *fp3;
