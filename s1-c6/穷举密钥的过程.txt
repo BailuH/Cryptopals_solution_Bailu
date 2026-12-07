@@ -1,0 +1,138 @@
+==== assuming the keysize is 29 ====
+ROUND 1:
+最佳的密钥是 84,明文：Ibhcl na ro 
+ncemmoiavano pt1dhgn an'  euY hbo.oxaa ef ygeyoar 
+hd
+o e bc  n'ueoanteraayo yio
+btdc,s,分数：548.020000
+ROUND 2:
+最佳的密钥是 101,明文：'eis adnnuuiM'a nelnsen'nol - yi 
+k shtrton ln mi nI rGihr  romSt YwiaYoaal  r,mry  yyy  
+ emPohe, i,分数：710.322000
+ROUND 3:
+最佳的密钥是 114,明文：mllttl iogtty,u
+,  'e   efau2
+mleIe- ao, uomy!Vicwdcaeln ethtuip monnrOdnnycae eettdb ,gwLt.elyar Cc,分数：608.344000
+ROUND 4:
+最佳的密钥是 109,明文： leahltlt h   sA 
+t  mdp fyp-Feif  -nn  n' y  anai eraugt halnnaleu  .!y dra  d  iheo- ohah  a t wo ,分数：904.383000
+ROUND 5:
+最佳的密钥是 105,明文：b  sa hl k fpGentSha
+ealy   3ossfch oggpolt eCn'tng eke hserederi  am  's ilf
+ou
+maad-g iya
+oyy nhm
+,分数：520.483000
+ROUND 6:
+最佳的密钥是 110,明文：a
+tyttealialoo dhoelT naamta r teaeS  ertliGaoi ioii s teo dd ,kkomny
+asmdcliL pYetdy o
+t t
+n ofoie,分数：604.856000
+ROUND 7:
+最佳的密钥是 97,明文：cAh 'h 'acnos t e  lhacy'yhnY aicnrad
+ta  motmlhn rsb 
+o nV  
+ aenid 
+n eos tet o,   P ped P,tuuwt ,分数：661.010000
+ROUND 8:
+最佳的密钥是 116,明文：k eisegszkdwsVhingsoene   rdogtct  meB ciged elag
+l uaM ggIlbTIm cg tYdgln m,thcu Iwalwl ofl h n eo,分数：701.246000
+ROUND 9:
+最佳的密钥是 111,明文： r n mi y  ,eaaf etw d 
+who  ore twsnumtfe,,
+ ar S syrosh Piyh'aaehlio el'be  el a rnahabwuaCask
+ n,分数：688.357000
+ROUND 10:
+最佳的密钥是 114,明文：aof m ro.iI 'nt 
+taeg b
+aeum-ooxaaeoytyi t  So dsoseievie
+ k emt  temuIt te st ownwodyiyonnyotayPb ,分数：654.776000
+ROUND 11:
+最佳的密钥是 32,明文：ncltyZln n lsi'yW gditeSnaga-dcpnktni  cy nhpnI o tln intNpetr ifa ne' ti lDohdsayan  t y k m y lo
+,分数：741.846000
+ROUND 12:
+最佳的密钥是 88,明文：dkyh 'i 
+ be lsohoe rhttndhk  iide. nyseonooa cl pol'jngtoo hejcanhd!rcitboa eaenwsgstet,aytef mayP,分数：692.524000
+ROUND 13:
+最佳的密钥是 58,明文： i eDset
+
+ettl uyf 
+lataa  eKloa   t'ot uo mgaeiyupi o' owsae'u,nda  ean ends n nh  ih h n h uiuy l,分数：747.543000
+ROUND 14:
+最佳的密钥是 32,明文：Ing J shIIg oat  f
+Iiteg s
+ nuulta
+o,uym'wgehn kon n
+c a  s  ss a vmY n'
+ g twcaaew
+nabagdmaonts Ca,分数：459.913000
+ROUND 15:
+最佳的密钥是 66,明文：''ib 
+ e'tim  hdy T'e reloSiocsih 
+  'larhibedyeukc''kalgyeGb tItIeeow  Ss 
+eien reSgtoto utnk,itoy,分数：609.776000
+ROUND 16:
+最佳的密钥是 114,明文：m raDHg m nytGeoo'hmsi  i otck dafIDYlekeerot e  sr Cinoro.ean 'i   uethoatYpt dbeao  y  bs ,y chm ,分数：864.075000
+ROUND 17:
+最佳的密钥是 105,明文： olceiom c  ho nuce  st2sl  k,
+otl'eol e rldtspas yaandnou rsogmctiy,aeo doo ct a k tf,fwoif  s aet,分数：777.460000
+ROUND 18:
+最佳的密钥是 110,明文：rnskstiilo
+ce!w' aris h teIs  Sc ymlu 
+saesyia, tsinu' go'
+me e  hto kltd  ubhodt
+,chu uhoculmaAt h,分数：545.079000
+ROUND 19:
+最佳的密钥是 103,明文：i   htnkenTo  atsuenaoa-et ooIuiy  i kO  , , y ratnds g vr
+astth
+o u'el,o
+I'a  ot
+ oingnig neuy  oa,分数：662.644000
+ROUND 20:
+最佳的密钥是 32,明文：ntyoai'ettons
+y ts'  kn-n cun poogllcevpl 
+ w yhgo' elr
+ieSn rtaYu
+r9n  n'CrcdcnlYBmskoktitkts lfnt,分数：464.892000
+ROUND 21:
+最佳的密钥是 116,明文：ghefyn ,tr ci
+ gaesmy    tan leuuiiaaeeeonSyiieigp y ioAn t hiinogS 0iis'CEekou'eooe y yeeiy iiiu, ,分数：772.223000
+ROUND 22:
+最佳的密钥是 104,明文：iel  'c iojedSIir  y 
+aYthndsirs rkhnprraooottpne 
+owkol'aeNipnguhoe ntota,  crt uy s w   l mcttn f,分数：703.451000
+ROUND 23:
+最佳的密钥是 101,明文：n lmc rmnlupem viIn tAneoe  okc cle    ff ouh!,ortVuhevl mpatp'i t ai' , u pate m ,oomhmbalme  tkCu,分数：800.176000
+ROUND 24:
+最佳的密钥是 32,明文：'m euhaa'sst owen oohnya  fgmea
+a  
+ttaeepn      ra y i tapzti nt srs 
+ bsYino bet nnuiuon u w
+lyon,分数：674.028000
+ROUND 25:
+最佳的密钥是 110,明文： i
+ tazn  tsyoi 'c wed  
+buoe lInaSTrrncrl pa
+I
+lynp Cnthziiind'rtt  fYseeotdr
+e hy,gstsydyshhPe mk,分数：471.454000
+ROUND 26:
+最佳的密钥是 111,明文：tkI
+try mm  etla odny ktIeno ma' nahyydt.a-r 
+'Iiiietr'hien n'o ahe
+maoo  uc ,S -oo  iei, oieil mey,分数：649.991000
+ROUND 27:
+最佳的密钥是 105,明文：henWid Iyylglhl ani  Iihtakdwyfmbdme i   c-osVmnknloha rsd'
+' wtpap'ysu mt he os-uue
+c c pucatalu  ,分数：602.811000
+ROUND 28:
+最佳的密钥是 115,明文：e  en 
+'  eol  dttspl de't  o r e srtno
+
+e bpI teglpezto   S onipt 8 trIahcinI q g'v
+ b gl  reyosom,分数：706.818000
+ROUND 29:
+最佳的密钥是 101,明文： wel'aVmdmt i'ba rshoc  s i
+oraatmoeo'vB
+,OaoPco  al yruhbstgn ge d9y,  deandccuAhreSSoGoadC   uinu,分数：625.443000
