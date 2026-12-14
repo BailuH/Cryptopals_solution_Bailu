@@ -1,2 +1,2 @@
 CompileFlags:
-  Add: [-I../common]
+  Add: [-I../common, -I../common/aes]
