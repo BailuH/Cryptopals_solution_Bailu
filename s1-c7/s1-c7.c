@@ -3,6 +3,7 @@
 #include <aes128.h>
 #include <base64.h>
 #include <aes128_ecb_mode.h>
+#include <pkcs7.h>
 
 #define KEY "YELLOW SUBMARINE"
 
@@ -33,7 +34,9 @@ int main(){
         exit(1);
     }
     aes128_ecb_decrypt(buffer, buffer, len_bytes, KEY);
-    fprintf(fp2, "明文：\n%s",buffer);
+    len_bytes = pkcs7_unpad(buffer, len_bytes, AES128_BLOCK_LEN);
+    buffer[len_bytes] = '\0';
+    fprintf(fp2, "明文：\n%s",(char*)buffer);
 
     fclose(fp1);
     fclose(fp2);
