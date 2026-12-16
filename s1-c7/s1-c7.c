@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <aes128.h>
 #include <base64.h>
-#include <aes128_ecb_mode.h>
+#include <aes128_algorithm.h>
 #include <pkcs7.h>
 
 #define KEY "YELLOW SUBMARINE"
