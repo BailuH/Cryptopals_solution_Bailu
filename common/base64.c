@@ -7,7 +7,7 @@
 static const char b64_table[] =
     "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
 
-void bytes2b64(uint8_t* data, size_t len, char* out){
+size_t bytes2b64(uint8_t* data, size_t len, char* out){
     size_t i = 0, o = 0;
 
     while(i+3 <= len){
@@ -42,6 +42,7 @@ void bytes2b64(uint8_t* data, size_t len, char* out){
         out[o++] = '=';
         out[o++] = '=';
     }
+    return o;
 }
 
 // 将单个base64字符映射到4字节(低6位)
