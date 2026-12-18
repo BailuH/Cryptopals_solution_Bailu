@@ -6,6 +6,7 @@
 #include <stdlib.h>
 #include <sys/random.h>
 #include <string.h>
+#include <time.h>
 
 #define MODE_ECB 0
 #define MODE_CBC 1
@@ -51,6 +52,7 @@ size_t encryption_oracle(const unsigned char *input, size_t input_len, unsigned 
 int main(){
     int c, out_mode;
     FILE *fp1, *fp2;
+    srand((unsigned)time(NULL));
     fp1 = fopen("s2-c3/明文输入.txt", "rb");
     if (fp1 == NULL) {
         printf("读取文件失败，程序已退出！\n");
@@ -81,5 +83,7 @@ int main(){
         cipher_hex[b64_len] = '\0';
         fprintf(fp2, "cipher %zu:%s[work mode:%d]\n", i+1, cipher_hex, out_mode);
     }
+    fclose(fp1);
+    fclose(fp2);
     return 0;
 }
